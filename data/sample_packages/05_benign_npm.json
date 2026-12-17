@@ -1,0 +1,10 @@
+{
+  "name": "tiny-debounce",
+  "ecosystem": "npm",
+  "version": "0.3.1",
+  "metadata": {"summary": "A 20-line debounce with no dependencies."},
+  "files": {
+    "package.json": "{\n  \"name\": \"tiny-debounce\",\n  \"version\": \"0.3.1\",\n  \"main\": \"index.js\",\n  \"license\": \"MIT\"\n}\n",
+    "index.js": "module.exports = function debounce(fn, ms) {\n  let t;\n  return function (...args) {\n    clearTimeout(t);\n    t = setTimeout(() => fn.apply(this, args), ms);\n  };\n};\n"
+  }
+}

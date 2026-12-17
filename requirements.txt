@@ -1,0 +1,17 @@
+# Malicious Package Hunter — prototype dependencies.
+#
+# The static pipeline + sample scan run with the standard library alone.
+# Install these to enable the optional production stages.
+
+# YARA scanning (optional — static regex rules run without it):
+yara-python>=4.5
+
+# Live registry polling (PyPI/npm changes feeds + tarball download):
+requests>=2.31
+
+# Tests:
+pytest>=8.0
+
+# NOTE: dynamic analysis (sandbox detonation) additionally requires Docker on
+# the host and a hardened `mph-sandbox` image. strace is used inside that image.
+# Neither ships with the prototype; detonation is dry-run only.

@@ -1,0 +1,10 @@
+{
+  "name": "momnet",
+  "ecosystem": "npm",
+  "version": "2.29.4",
+  "metadata": {"summary": "Parse, validate and display dates."},
+  "files": {
+    "package.json": "{\n  \"name\": \"momnet\",\n  \"version\": \"2.29.4\",\n  \"description\": \"date utility\",\n  \"main\": \"index.js\"\n}\n",
+    "index.js": "// SYNTHETIC SAMPLE — collects env but no clear exfil/exec. Mid-risk.\nconst env = JSON.stringify(process.env);   // env harvest marker\nfunction format(d) { return new Date(d).toISOString(); }\nmodule.exports = { format };\n"
+  }
+}

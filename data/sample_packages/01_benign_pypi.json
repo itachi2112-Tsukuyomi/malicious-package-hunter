@@ -1,0 +1,10 @@
+{
+  "name": "jsonschema-lite",
+  "ecosystem": "pypi",
+  "version": "1.2.0",
+  "metadata": {"summary": "A tiny JSON Schema validator.", "author": "example"},
+  "files": {
+    "setup.py": "from setuptools import setup, find_packages\n\nsetup(\n    name=\"jsonschema-lite\",\n    version=\"1.2.0\",\n    packages=find_packages(),\n    install_requires=[],\n    python_requires=\">=3.8\",\n)\n",
+    "jsonschema_lite/__init__.py": "def validate(instance, schema):\n    \"\"\"Minimal type/required check. Pure, no side effects.\"\"\"\n    if schema.get(\"type\") == \"object\" and not isinstance(instance, dict):\n        raise ValueError(\"expected object\")\n    for key in schema.get(\"required\", []):\n        if key not in instance:\n            raise ValueError(f\"missing required key: {key}\")\n    return True\n"
+  }
+}
